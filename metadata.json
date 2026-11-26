@@ -1,0 +1,6 @@
+{
+  "name": "KalmanLab — Kalman Filter Tracking & MATLAB Workbench",
+  "description": "Interactive Kalman Filter tracking and state estimation simulator with live covariance visualization, matrix inspection, and dynamically generated MATLAB scripts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
